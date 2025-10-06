@@ -1,0 +1,6 @@
+{
+  "rubyLsp.rubyVersionManager": {
+    "identifier": "none"
+  },
+  "rubyLsp.customRubyCommand": "PATH=/usr/local/bin:$PATH"
+}
